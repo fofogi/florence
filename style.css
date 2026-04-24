@@ -1,0 +1,168 @@
+
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f4f9;
+  color:blue;
+  padding: 20px;
+}
+
+/* Navigation Bar */
+nav {
+  background: #333;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color:blue; 
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: blue;
+}
+
+/* Heading */
+h1 {
+  margin: 20px 0;
+  text-align: center;
+  color:blue;
+}
+
+/* Paragraph */
+p {
+  max-width: 600px;
+  margin: 0 auto 20px auto;
+  text-align: center;
+  font-size: 1.1em;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: blue;
+  padding: 15px 0;
+  text-align: center;
+  margin-top: 40px;
+}
+
+footer nav a {
+  color: blue;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+footer nav a:hover {
+  text-decoration: underline;
+}
+
+/* Gallery styles */
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.gallery img {
+  width: 250px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+.lead {
+  text-align: center;
+  margin-bottom: 10px;
+  color: blue;
+
+
+}/* General reset */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  color: blue;
+}
+
+/* Navigation bar */
+nav {
+  background-color: #333333;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color:blue;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color:blue;
+}
+
+/* Page heading */
+h1 {
+  text-align: center;
+  margin: 20px 0;
+  color: blue;
+}
+
+/* Gallery styling */
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.gallery img {
+  width: 250px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px white(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* Footer styling */
+
+
+.footer-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.footer-container nav a {
+  color: blue;  
+  text-decoration: none;
+}
+
+.footer-container nav a:hover {
+  color: fuchsia;
+}
